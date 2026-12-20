@@ -1,6 +1,6 @@
 # Notes
 
-- `@timestamp` di Wazuh ≠ waktu sumber journal.
-- `L13` adalah celah cakupan sensor di skenario; agent lab tetap mengirim log.
-- OSINT hanya dari nama/ekstensi, tanpa IP/akun/sesi.
-- Atribusi Akira confidence rendah: tidak ada sampel/hash.
+- Wazuh `@timestamp` reflects ingestion time, not the journal source time.
+- `L13` represents a sensor coverage gap in the scenario; the lab agent was still sending logs.
+- OSINT was performed using only artifact names and extensions, without IPs, accounts, or session IDs.
+- Akira attribution confidence is low: no malware sample or hash was available for validation.
